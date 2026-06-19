@@ -1,0 +1,6 @@
+query,predicted_label,confidence,max_similarity,top_k_case_ids,method,voting
+terdakwa terbukti menjadi bandar judi togel dan mengedarkan kupon taruhan kepada warga sekitar,ringan,0.8592,0.1716,"['case_002', 'case_003', 'case_021', 'case_013', 'case_024']",tfidf,weighted
+terdakwa kedapatan bermain judi kartu remi di warung kopi dengan taruhan uang kecil,ringan,0.6416,0.2108,"['case_027', 'case_020', 'case_008', 'case_015', 'case_018']",tfidf,weighted
+terdakwa mengelola situs judi online dengan omzet ratusan juta rupiah dan sudah pernah dihukum sebelumnya,ringan,0.6076,0.0934,"['case_002', 'case_031', 'case_017', 'case_007', 'case_034']",tfidf,weighted
+terdakwa menyediakan tempat untuk perjudian sabung ayam dan menarik komisi dari setiap taruhan,ringan,0.5517,0.1384,"['case_005', 'case_001', 'case_033', 'case_011', 'case_013']",tfidf,weighted
+terdakwa diduga terlibat judi namun tidak ditemukan cukup bukti keterlibatan langsung,tidak_diketahui,0.6015,0.1142,"['case_031', 'case_017', 'case_007', 'case_034', 'case_035']",tfidf,weighted

@@ -1,0 +1,3 @@
+Letakkan minimal 30 file PDF putusan Perjudian PN Surabaya 2026 di folder ini.
+Unduh dari: https://putusan3.mahkamahagung.go.id
+Filter: Klasifikasi=Pidana Umum, Sub-klasifikasi=Perjudian, Pengadilan=PN Surabaya, Tahun=2026

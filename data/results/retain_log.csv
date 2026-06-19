@@ -1,0 +1,2 @@
+case_id,query,predicted_label,confirmed_label,confidence,max_similarity,accepted,reasons,dry_run
+case_036,terdakwa memfasilitasi judi online melalui aplikasi pesan instan dan menerima transfer taruhan dari puluhan member,ringan,berat,0.7819,0.095,False,max_similarity 0.10 < 0.25; prediksi 'ringan' != label dikonfirmasi 'berat',True

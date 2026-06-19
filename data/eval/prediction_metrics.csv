@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1_score
+CBR (TF-IDF),1.0,1.0,1.0,1.0
+SVM,1.0,1.0,1.0,1.0
+Naive Bayes,1.0,1.0,1.0,1.0

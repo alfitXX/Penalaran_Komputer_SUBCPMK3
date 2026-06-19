@@ -1,0 +1,47 @@
+[
+  {
+    "query": "terdakwa terbukti menjadi bandar judi togel dan mengedarkan kupon taruhan kepada warga sekitar",
+    "expected_label": "sedang"
+  },
+  {
+    "query": "terdakwa kedapatan bermain judi kartu remi di warung kopi dengan taruhan uang kecil",
+    "expected_label": "ringan"
+  },
+  {
+    "query": "terdakwa mengelola situs judi online dengan omzet ratusan juta rupiah dan sudah pernah dihukum sebelumnya",
+    "expected_label": "berat"
+  },
+  {
+    "query": "terdakwa hanya menonton permainan judi tanpa ikut bertaruh dan tidak terbukti bersalah",
+    "expected_label": "bebas"
+  },
+  {
+    "query": "terdakwa menyediakan tempat untuk perjudian sabung ayam dan menarik komisi dari setiap taruhan",
+    "expected_label": "sedang"
+  },
+  {
+    "query": "Menimbang bahwa Terdakwa didakwa berdasarkan surat dakwaan Penuntut Umum Nomor PDM-608/Tg.Prk/02/2026, tanggal 5 Februari 2026 sebagai berikut: Pertama: Bahwa Terdakwa Reza Trilaksono Bin Moh.Jatem pada hari Minggu tanggal 07 Desember 2025 sekitar jam 02.57 WIB atau setidak-tidaknya pada suatu waktu lain di tahun 2025 bertempat di Jalan Simo Pomahan Baru Barat 1-A/11, Kelurahan Simomulyo Baru, Kecamatan Sukomanunggal, Kota Surabaya atau setidak-tidaknya pada tempat lain yang masih termasuk dalam daerah hukum Pengadilan Negeri Surabaya yang berwenang mengadili perkara, tanpa izin menjadikan tur",
+    "expected_label": "ringan",
+    "source_case_id": "case_024"
+  },
+  {
+    "query": "Menimbang, bahwa Terdakwa diajukan ke persidangan oleh PenuntutUmum didakwa berdasarkan surat dakwaan sebagai berikut: PERTAMABahwa, Terdakwa SYUKUR SUARDI pada hari Selasa, tanggal 23 Desember2025 sekira pukul 18.00 WIB, bertempat di kantor Polsek Asemrowo di JalanAsem Raya 2-C, kelurahan Asemrowo, Kecamatan Asemrowo, Kota Surabaya,atau setidak-tidaknya pada suatu waktu tertentu pada bulan Desember 2025,atau setidak-tidaknya pada suatu waktu tertentu pada tahun 2025, atau setidak-tidaknya disuatu tempat lain yang masih termasuk dalam daerah hukumPengadilan Negeri Surabaya yang berwenang memer",
+    "expected_label": "ringan",
+    "source_case_id": "case_019"
+  },
+  {
+    "query": "Menimbang, bahwa Terdakwa diajukan ke persidangan oleh Penuntut Umum didakwa berdasarkan surat dakwaan sebagai berikut: PERTAMA: Bahwa terdakwa ABD. ROHIM Bin WARDI (Alm) pada hari Kamis tanggal 13 November 2025 sekitar jam 15.00 WIB atau setidak-tidaknya pada suatu waktu lain di tahun 2025 bertempat di Warkop Bejo yang berada di Jalan Endrosono, Kelurahan Wonokusumo, Kecamatan Semampir, Kota Surabaya atau setidak-tidaknya pada tempat lain yang masih termasuk dalam daerah hukum Pengadilan Negeri Surabaya yang berwenang mengadili perkara tanpa izin menjadikan turut serta pada permainan judi seb",
+    "expected_label": "ringan",
+    "source_case_id": "case_002"
+  },
+  {
+    "query": "Menimbang bahwa Terdakwa diajukan ke persidangan oleh Penuntut Umum didakwa berdasarkan surat dakwaan sebagai berikut : PERTAMA Bahwa terdakwa ALIF ZAKARIAH ANSORY Bin (Alm) SABIKIS, pada hari Rabu tanggal 31 Desember 2025 sekira pukul 16.30 WIB atau setidaknya dalam bulan Desember 2025 atau setidaknya dalam tahun 2025, bertempat di Makam Kembang Kuning, Jalan Kembang Kuning Nomor 01 Kelurahan Pakis Kecamatan Sawahan Kota Surabaya atau setidaknya pada suatu tempat yang masih termasuk dalam daerah hukum Pengadilan Negeri Surabaya, tanpa izin menawarkan atau memberi kesempatan kepada umum untuk",
+    "expected_label": "ringan",
+    "source_case_id": "case_014"
+  },
+  {
+    "query": "Menimbang, bahwa Terdakwa diajukan ke persidangan oleh PenuntutUmum didakwa berdasarkan surat dakwaan sebagai berikut: PERTAMABahwa ia terdakwa HENRY SUSILO BIN SARDJONO pada hari Rabutanggal 07 Januari 2026 sekira jam 09.31 wib atau pada suatu waktudalam bulan Januari tahun 2026 atau pada suatu waktu dalam tahun 2026bertempat di Garasi Truck PT Putra Bhakti Ikutubo Jl Greges Jaya II Blok DNo 12 Kota Surabaya atau pada suatu tempat lain yang masih termasukdalam daerah hukum Pengadilan Negeri Surabaya yang berwenangmemeriksa dan mengadili perkara tanpa izin menjadikan turut serta pada permainan",
+    "expected_label": "ringan",
+    "source_case_id": "case_033"
+  }
+]

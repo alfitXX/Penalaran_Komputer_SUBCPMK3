@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files (terlalu besar untuk di-commit)
+models/*.pkl
+models/*.npy
+
+# Data mentah (PDF) - opsional, uncomment jika tidak mau commit PDF
+# data/raw/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
