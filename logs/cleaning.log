@@ -1,2 +1,38 @@
 2026-06-19 15:31:47,833 | INFO | === Mulai proses cleaning case base: Perjudian PN Surabaya 2026 ===
 2026-06-19 15:31:47,876 | INFO | Ditemukan 35 file PDF di D:\Informatika\Penalaran Komputer\Tugas Cpmk 3\cbr-perjudian\cbr-perjudian\data\raw
+2026-06-19 15:31:49,820 | INFO | putusan_313_pid.b_2026_pn_sby_20260619142141.pdf -> case_001.txt | OK | 15873 kata
+2026-06-19 15:31:50,300 | INFO | putusan_334_pid.b_2026_pn_sby_20260619142207.pdf -> case_002.txt | OK | 4852 kata
+2026-06-19 15:31:50,787 | INFO | putusan_362_pid.b_2026_pn_sby_20260619142355.pdf -> case_003.txt | OK | 4378 kata
+2026-06-19 15:31:51,378 | INFO | putusan_390_pid.b_2026_pn_sby_20260619142412.pdf -> case_004.txt | OK | 4826 kata
+2026-06-19 15:31:51,845 | INFO | putusan_391_pid.b_2026_pn_sby_20260619142025.pdf -> case_005.txt | OK | 4715 kata
+2026-06-19 15:31:52,286 | INFO | putusan_404_pid.b_2026_pn_sby_20260619142114.pdf -> case_006.txt | OK | 4082 kata
+2026-06-19 15:31:52,794 | INFO | putusan_430_pid.b_2026_pn_sby_20260619140843.pdf -> case_007.txt | OK | 4594 kata
+2026-06-19 15:31:53,357 | INFO | putusan_437_pid.b_2026_pn_sby_20260619142133.pdf -> case_008.txt | OK | 5130 kata
+2026-06-19 15:31:53,732 | INFO | putusan_446_pid.b_2026_pn_sby_20260619142126.pdf -> case_009.txt | OK | 3433 kata
+2026-06-19 15:31:54,251 | INFO | putusan_447_pid.b_2026_pn_sby_20260619141800.pdf -> case_010.txt | OK | 4936 kata
+2026-06-19 15:31:54,850 | INFO | putusan_454_pid.b_2026_pn_sby_20260619141931.pdf -> case_011.txt | OK | 5754 kata
+2026-06-19 15:31:55,791 | INFO | putusan_455_pid.b_2026_pn_sby_20260619141052.pdf -> case_012.txt | OK | 7568 kata
+2026-06-19 15:31:56,572 | INFO | putusan_461_pid.b_2026_pn_sby_20260619140932.pdf -> case_013.txt | OK | 6692 kata
+2026-06-19 15:31:57,094 | INFO | putusan_473_pid.b_2026_pn_sby_20260619140924.pdf -> case_014.txt | OK | 6048 kata
+2026-06-19 15:31:57,732 | INFO | putusan_475_pid.b_2026_pn_sby_20260619140914.pdf -> case_015.txt | OK | 5699 kata
+2026-06-19 15:31:58,506 | INFO | putusan_476_pid.b_2026_pn_sby_20260619142404.pdf -> case_016.txt | OK | 6677 kata
+2026-06-19 15:31:59,078 | INFO | putusan_487_pid.b_2026_pn_sby_20260619140626.pdf -> case_017.txt | OK | 5590 kata
+2026-06-19 15:31:59,556 | INFO | putusan_490_pid.b_2026_pn_sby_20260619141010.pdf -> case_018.txt | OK | 4405 kata
+2026-06-19 15:32:00,254 | INFO | putusan_509_pid.b_2026_pn_sby_20260619140815.pdf -> case_019.txt | OK | 6754 kata
+2026-06-19 15:32:01,018 | INFO | putusan_510_pid.b_2026_pn_sby_20260619141551.pdf -> case_020.txt | OK | 6555 kata
+2026-06-19 15:32:01,575 | INFO | putusan_513_pid.b_2026_pn_sby_20260619142305.pdf -> case_021.txt | OK | 4802 kata
+2026-06-19 15:32:02,217 | INFO | putusan_532_pid.b_2026_pn_sby_20260619140806.pdf -> case_022.txt | OK | 6151 kata
+2026-06-19 15:32:03,029 | INFO | putusan_540_pid.b_2026_pn_sby_20260619140700.pdf -> case_023.txt | OK | 7002 kata
+2026-06-19 15:32:03,753 | INFO | putusan_541_pid.b_2026_pn_sby_20260619141900.pdf -> case_024.txt | OK | 5603 kata
+2026-06-19 15:32:04,371 | INFO | putusan_546_pid.b_2026_pn_sby_20260619141409.pdf -> case_025.txt | OK | 5272 kata
+2026-06-19 15:32:04,914 | INFO | putusan_568_pid.b_2026_pn_sby_20260619142106.pdf -> case_026.txt | OK | 4876 kata
+2026-06-19 15:32:05,743 | INFO | putusan_577_pid.b_2026_pn_sby_20260619141939.pdf -> case_027.txt | OK | 7819 kata
+2026-06-19 15:32:06,300 | INFO | putusan_580_pid.b_2026_pn_sby_20260619140159.pdf -> case_028.txt | OK | 4730 kata
+2026-06-19 15:32:06,673 | INFO | putusan_599_pid.b_2026_pn_sby_20260619141538.pdf -> case_029.txt | OK | 3089 kata
+2026-06-19 15:32:07,425 | INFO | putusan_621_pid.b_2026_pn_sby_20260619140651.pdf -> case_030.txt | OK | 5771 kata
+2026-06-19 15:32:07,972 | INFO | putusan_647_pid.b_2026_pn_sby_20260619142257.pdf -> case_031.txt | OK | 5338 kata
+2026-06-19 15:32:08,490 | INFO | putusan_663_pid.b_2026_pn_sby_20260619140726.pdf -> case_032.txt | OK | 4238 kata
+2026-06-19 15:32:09,072 | INFO | putusan_689_pid.b_2026_pn_sby_20260619140617.pdf -> case_033.txt | OK | 5085 kata
+2026-06-19 15:32:09,680 | INFO | putusan_743_pid.b_2026_pn_sby_20260619140557.pdf -> case_034.txt | OK | 5323 kata
+2026-06-19 15:32:09,743 | WARNING | putusan_876_pid.b_2026_pn_sby_20260619095748.pdf -> case_035.txt | PERLU DICEK | alasan: tidak ada kata kunci domain perjudian | 501 kata
+2026-06-19 15:32:09,744 | INFO | === Selesai proses cleaning ===
